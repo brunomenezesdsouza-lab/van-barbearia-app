@@ -1,0 +1,6 @@
+{
+  "name": "Van barbearia",
+  "description": "Sistema de agendamento completo para a Barbearia Van com acessos Admin e Cliente, fidelidade, histórico e simulações de avisos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
